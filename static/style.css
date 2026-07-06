@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#020d2d,#041b55,#052b8c,#083fbe);
+    color:#fff;
+}
+
+.wrapper{
+    width:1200px;
+}
+
+h1{
+    text-align:center;
+    font-size:60px;
+    color:#3ee7ff;
+    margin-bottom:15px;
+    text-shadow:0 0 15px #00eaff;
+}
+
+.line{
+    width:700px;
+    height:2px;
+    background:#1ba6ff;
+    margin:15px auto 45px;
+}
+
+.container{
+    display:flex;
+    justify-content:space-between;
+    gap:40px;
+}
+
+.card{
+    width:48%;
+    padding:35px;
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(0,180,255,.4);
+    border-radius:25px;
+    backdrop-filter:blur(18px);
+    box-shadow:0 0 30px rgba(0,100,255,.25);
+}
+
+.card h2{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:30px;
+    color:#fff;
+}
+
+label{
+    display:block;
+    margin-top:18px;
+    margin-bottom:8px;
+    font-size:18px;
+}
+
+input{
+    width:100%;
+    padding:16px;
+    border-radius:12px;
+    border:1px solid rgba(255,255,255,.2);
+    background:rgba(255,255,255,.06);
+    color:white;
+    font-size:16px;
+    outline:none;
+    transition:.3s;
+}
+
+input::placeholder{
+    color:#b9d8ff;
+}
+
+input:focus{
+    border:1px solid #00eaff;
+    box-shadow:0 0 15px #00eaff;
+}
+
+button{
+    width:100%;
+    margin-top:30px;
+    padding:16px;
+    border:none;
+    border-radius:12px;
+    background:linear-gradient(90deg,#14d8ff,#0b7cff);
+    color:white;
+    font-size:20px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 0 20px #00c8ff;
+}
+
+.forgot{
+    display:block;
+    text-align:center;
+    margin-top:20px;
+    color:#2fe4ff;
+    text-decoration:none;
+}
+
+.forgot:hover{
+    color:#fff;
+}
+
+@media(max-width:900px){
+
+.container{
+    flex-direction:column;
+}
+
+.card{
+    width:100%;
+}
+
+h1{
+    font-size:42px;
+}
+
+.line{
+    width:300px;
+}
+
+}

@@ -1,0 +1,13 @@
+{
+  "name": "CYBER DEFENCE SYSTEM",
+  "version": "1.0.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pulkitshukla122/CYBER-DEFENCE-SYSTEM.git"
+  },
+
+
+  "dependencies": {
+    "flask": "^0.2.10"
+  }
+}

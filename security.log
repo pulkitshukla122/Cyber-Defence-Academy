@@ -1,0 +1,626 @@
+2026-06-28 14:12:58,701 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-28 14:12:58,701 - [33mPress CTRL+C to quit[0m
+2026-06-28 14:12:58,704 -  * Restarting with stat
+2026-06-28 14:12:59,047 -  * Debugger is active!
+2026-06-28 14:12:59,049 -  * Debugger PIN: 193-012-585
+2026-06-28 14:17:49,083 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-28 14:17:49,083 - [33mPress CTRL+C to quit[0m
+2026-06-28 14:17:49,085 -  * Restarting with stat
+2026-06-28 14:17:49,635 -  * Debugger is active!
+2026-06-28 14:17:49,637 -  * Debugger PIN: 782-144-805
+2026-06-28 19:11:12,038 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-28 19:11:12,038 - [33mPress CTRL+C to quit[0m
+2026-06-28 19:11:12,040 -  * Restarting with stat
+2026-06-28 19:11:12,566 -  * Debugger is active!
+2026-06-28 19:11:12,570 -  * Debugger PIN: 782-144-805
+2026-06-28 19:17:12,989 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-28 19:17:12,989 - [33mPress CTRL+C to quit[0m
+2026-06-28 19:17:12,990 -  * Restarting with stat
+2026-06-28 19:17:13,288 -  * Debugger is active!
+2026-06-28 19:17:13,290 -  * Debugger PIN: 782-144-805
+2026-06-28 19:23:04,624 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-28 19:23:04,736 -  * Restarting with stat
+2026-06-28 19:23:07,369 -  * Debugger is active!
+2026-06-28 19:23:07,373 -  * Debugger PIN: 782-144-805
+2026-06-28 19:23:12,269 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-28 19:23:12,303 -  * Restarting with stat
+2026-06-28 19:23:12,953 -  * Debugger is active!
+2026-06-28 19:23:12,956 -  * Debugger PIN: 782-144-805
+2026-06-28 19:23:15,491 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-28 19:23:15,537 -  * Restarting with stat
+2026-06-28 19:23:15,985 -  * Debugger is active!
+2026-06-28 19:23:15,987 -  * Debugger PIN: 782-144-805
+2026-06-28 19:23:18,480 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-28 19:23:18,511 -  * Restarting with stat
+2026-06-28 19:23:18,903 -  * Debugger is active!
+2026-06-28 19:23:18,906 -  * Debugger PIN: 782-144-805
+2026-06-28 19:23:20,278 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-28 19:23:20,309 -  * Restarting with stat
+2026-06-28 19:23:20,902 -  * Debugger is active!
+2026-06-28 19:23:20,904 -  * Debugger PIN: 782-144-805
+2026-06-28 19:23:22,258 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-28 19:23:22,291 -  * Restarting with stat
+2026-06-28 19:23:22,705 -  * Debugger is active!
+2026-06-28 19:23:22,716 -  * Debugger PIN: 782-144-805
+2026-06-28 19:23:26,365 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-28 19:23:26,410 -  * Restarting with stat
+2026-06-28 19:23:26,942 -  * Debugger is active!
+2026-06-28 19:23:26,944 -  * Debugger PIN: 782-144-805
+2026-06-28 19:23:29,402 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-28 19:23:29,436 -  * Restarting with stat
+2026-06-28 19:23:29,859 -  * Debugger is active!
+2026-06-28 19:23:29,863 -  * Debugger PIN: 782-144-805
+2026-06-28 19:23:54,415 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-28 19:23:54,440 -  * Restarting with stat
+2026-06-28 19:23:54,817 -  * Debugger is active!
+2026-06-28 19:23:54,819 -  * Debugger PIN: 782-144-805
+2026-06-28 19:23:56,306 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-28 19:23:56,381 -  * Restarting with stat
+2026-06-28 19:23:56,810 -  * Debugger is active!
+2026-06-28 19:23:56,812 -  * Debugger PIN: 782-144-805
+2026-06-28 19:23:58,132 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-28 19:23:58,164 -  * Restarting with stat
+2026-06-28 19:23:58,574 -  * Debugger is active!
+2026-06-28 19:23:58,576 -  * Debugger PIN: 782-144-805
+2026-06-28 19:24:01,132 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-28 19:24:01,172 -  * Restarting with stat
+2026-06-28 19:24:01,605 -  * Debugger is active!
+2026-06-28 19:24:01,608 -  * Debugger PIN: 782-144-805
+2026-06-28 19:24:04,031 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-28 19:24:04,062 -  * Restarting with stat
+2026-06-28 19:24:04,481 -  * Debugger is active!
+2026-06-28 19:24:04,483 -  * Debugger PIN: 782-144-805
+2026-06-28 19:24:09,540 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-28 19:24:09,608 -  * Restarting with stat
+2026-06-28 19:24:10,258 -  * Debugger is active!
+2026-06-28 19:24:10,262 -  * Debugger PIN: 782-144-805
+2026-06-28 19:24:33,684 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-28 19:24:33,717 -  * Restarting with stat
+2026-06-28 19:24:34,080 -  * Debugger is active!
+2026-06-28 19:24:34,081 -  * Debugger PIN: 782-144-805
+2026-06-28 19:24:35,647 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-28 19:24:35,723 -  * Restarting with stat
+2026-06-28 19:24:36,283 -  * Debugger is active!
+2026-06-28 19:24:36,285 -  * Debugger PIN: 782-144-805
+2026-06-28 19:24:58,363 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-28 19:24:58,402 -  * Restarting with stat
+2026-06-28 19:24:59,066 -  * Debugger is active!
+2026-06-28 19:24:59,069 -  * Debugger PIN: 782-144-805
+2026-06-28 19:25:00,516 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-28 19:25:00,555 -  * Restarting with stat
+2026-06-28 19:25:00,958 -  * Debugger is active!
+2026-06-28 19:25:00,962 -  * Debugger PIN: 782-144-805
+2026-06-28 19:31:00,863 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-28 19:31:00,915 -  * Restarting with stat
+2026-06-28 19:33:54,081 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-28 19:33:54,082 - [33mPress CTRL+C to quit[0m
+2026-06-28 19:33:54,086 -  * Restarting with stat
+2026-06-28 19:33:54,679 -  * Debugger is active!
+2026-06-28 19:33:54,681 -  * Debugger PIN: 782-144-805
+2026-06-28 19:35:36,533 - 127.0.0.1 - - [28/Jun/2026 19:35:36] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-06-28 19:35:36,625 - 127.0.0.1 - - [28/Jun/2026 19:35:36] "GET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2026-06-28 19:35:36,633 - 127.0.0.1 - - [28/Jun/2026 19:35:36] "GET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2026-06-28 19:35:36,766 - 127.0.0.1 - - [28/Jun/2026 19:35:36] "GET /?__debugger__=yes&cmd=resource&f=console.png&s=cyDdsRwIIuJ7m7lAStsI HTTP/1.1" 200 -
+2026-06-28 19:35:36,838 - 127.0.0.1 - - [28/Jun/2026 19:35:36] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2026-06-28 19:36:10,666 - 127.0.0.1 - - [28/Jun/2026 19:36:10] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-06-28 19:36:10,753 - 127.0.0.1 - - [28/Jun/2026 19:36:10] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-06-28 19:36:10,756 - 127.0.0.1 - - [28/Jun/2026 19:36:10] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-06-28 19:36:10,800 - 127.0.0.1 - - [28/Jun/2026 19:36:10] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png&s=cyDdsRwIIuJ7m7lAStsI HTTP/1.1[0m" 304 -
+2026-06-28 19:36:10,863 - 127.0.0.1 - - [28/Jun/2026 19:36:10] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-06-28 19:38:24,660 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-28 19:38:24,660 - [33mPress CTRL+C to quit[0m
+2026-06-28 19:38:24,661 -  * Restarting with stat
+2026-06-28 19:38:24,978 -  * Debugger is active!
+2026-06-28 19:38:24,979 -  * Debugger PIN: 782-144-805
+2026-06-28 19:41:07,664 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-28 19:41:07,664 - [33mPress CTRL+C to quit[0m
+2026-06-28 19:41:07,667 -  * Restarting with stat
+2026-06-28 19:41:08,616 -  * Debugger is active!
+2026-06-28 19:41:08,623 -  * Debugger PIN: 782-144-805
+2026-06-28 19:41:35,742 - 127.0.0.1 - - [28/Jun/2026 19:41:35] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-06-28 19:41:35,908 - 127.0.0.1 - - [28/Jun/2026 19:41:35] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-06-28 19:41:35,908 - 127.0.0.1 - - [28/Jun/2026 19:41:35] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-06-28 19:41:36,032 - 127.0.0.1 - - [28/Jun/2026 19:41:36] "GET /?__debugger__=yes&cmd=resource&f=console.png&s=Ypd7UwVZMUL9NmzmnK6P HTTP/1.1" 200 -
+2026-06-28 19:43:04,648 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-28 19:43:04,648 - [33mPress CTRL+C to quit[0m
+2026-06-28 19:43:04,656 -  * Restarting with stat
+2026-06-28 19:43:05,375 -  * Debugger is active!
+2026-06-28 19:43:05,378 -  * Debugger PIN: 782-144-805
+2026-06-28 19:44:26,338 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-28 19:44:26,339 - [33mPress CTRL+C to quit[0m
+2026-06-28 19:44:26,341 -  * Restarting with stat
+2026-06-28 19:44:26,756 -  * Debugger is active!
+2026-06-28 19:44:26,758 -  * Debugger PIN: 782-144-805
+2026-06-28 19:45:40,954 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-28 19:45:40,954 - [33mPress CTRL+C to quit[0m
+2026-06-28 19:45:40,955 -  * Restarting with stat
+2026-06-28 19:45:41,357 -  * Debugger is active!
+2026-06-28 19:45:41,362 -  * Debugger PIN: 782-144-805
+2026-06-28 19:48:42,135 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-28 19:48:42,135 - [33mPress CTRL+C to quit[0m
+2026-06-28 19:48:42,136 -  * Restarting with stat
+2026-06-28 19:48:42,526 -  * Debugger is active!
+2026-06-28 19:48:42,530 -  * Debugger PIN: 782-144-805
+2026-06-28 19:49:39,427 - 127.0.0.1 - - [28/Jun/2026 19:49:39] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-06-28 19:49:39,552 - Error on request:
+Traceback (most recent call last):
+  File "C:\Users\Pulkit Shukla\AppData\Roaming\Python\Python313\site-packages\werkzeug\debug\__init__.py", line 347, in debug_application
+    app_iter = self.app(environ, start_response)
+  File "C:\Users\Pulkit Shukla\AppData\Roaming\Python\Python313\site-packages\flask\app.py", line 1536, in __call__
+    return self.wsgi_app(environ, start_response)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Pulkit Shukla\AppData\Roaming\Python\Python313\site-packages\flask\app.py", line 1514, in wsgi_app
+    response = self.handle_exception(e)
+  File "C:\Users\Pulkit Shukla\AppData\Roaming\Python\Python313\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\Pulkit Shukla\AppData\Roaming\Python\Python313\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\Pulkit Shukla\AppData\Roaming\Python\Python313\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Pulkit Shukla\AppData\Roaming\Python\Python313\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "c:\Users\Pulkit Shukla\OneDrive\Desktop\Cyber-Defense-System\app.py", line 281, in home
+    return render_template("index.html")
+  File "C:\Users\Pulkit Shukla\AppData\Roaming\Python\Python313\site-packages\flask\templating.py", line 150, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "C:\Users\Pulkit Shukla\AppData\Roaming\Python\Python313\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Pulkit Shukla\AppData\Roaming\Python\Python313\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Pulkit Shukla\AppData\Roaming\Python\Python313\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\Pulkit Shukla\AppData\Roaming\Python\Python313\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Pulkit Shukla\AppData\Roaming\Python\Python313\site-packages\flask\templating.py", line 66, in get_source
+    return self._get_source_fast(environment, template)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Pulkit Shukla\AppData\Roaming\Python\Python313\site-packages\flask\templating.py", line 100, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: index.html
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Pulkit Shukla\AppData\Roaming\Python\Python313\site-packages\werkzeug\serving.py", line 371, in run_wsgi
+    execute(self.server.app)
+    ~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Pulkit Shukla\AppData\Roaming\Python\Python313\site-packages\werkzeug\serving.py", line 334, in execute
+    for data in application_iter:
+                ^^^^^^^^^^^^^^^^
+  File "C:\Users\Pulkit Shukla\AppData\Roaming\Python\Python313\site-packages\werkzeug\debug\__init__.py", line 382, in debug_application
+    environ["wsgi.errors"].write("".join(tb.render_traceback_text()))
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument
+2026-06-28 19:49:39,868 - 127.0.0.1 - - [28/Jun/2026 19:49:39] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-06-28 19:49:39,884 - 127.0.0.1 - - [28/Jun/2026 19:49:39] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-06-28 19:49:39,984 - 127.0.0.1 - - [28/Jun/2026 19:49:39] "GET /?__debugger__=yes&cmd=resource&f=console.png&s=5lzJZ8SR77CixyWFkqjL HTTP/1.1" 200 -
+2026-06-29 15:13:21,941 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-29 15:13:21,943 - [33mPress CTRL+C to quit[0m
+2026-06-29 15:13:21,948 -  * Restarting with stat
+2026-06-29 15:13:22,285 -  * Debugger is active!
+2026-06-29 15:13:22,324 -  * Debugger PIN: 782-144-805
+2026-06-29 15:15:43,217 - 127.0.0.1 - - [29/Jun/2026 15:15:43] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-06-29 15:15:43,378 - 127.0.0.1 - - [29/Jun/2026 15:15:43] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-06-29 15:15:43,383 - 127.0.0.1 - - [29/Jun/2026 15:15:43] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-06-29 15:15:43,475 - 127.0.0.1 - - [29/Jun/2026 15:15:43] "GET /?__debugger__=yes&cmd=resource&f=console.png&s=sWb37HAGqT1hDOkad21s HTTP/1.1" 200 -
+2026-06-29 15:21:25,012 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-29 15:21:25,093 -  * Restarting with stat
+2026-06-29 15:21:27,509 -  * Debugger is active!
+2026-06-29 15:21:27,514 -  * Debugger PIN: 782-144-805
+2026-06-29 15:21:30,179 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-29 15:21:30,224 -  * Restarting with stat
+2026-06-29 15:21:30,795 -  * Debugger is active!
+2026-06-29 15:21:30,800 -  * Debugger PIN: 782-144-805
+2026-06-29 15:21:33,477 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-29 15:21:33,516 -  * Restarting with stat
+2026-06-29 15:21:34,262 -  * Debugger is active!
+2026-06-29 15:21:34,265 -  * Debugger PIN: 782-144-805
+2026-06-29 15:21:35,698 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-29 15:21:35,739 -  * Restarting with stat
+2026-06-29 15:21:36,369 -  * Debugger is active!
+2026-06-29 15:21:36,372 -  * Debugger PIN: 782-144-805
+2026-06-29 15:21:39,031 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-29 15:21:39,069 -  * Restarting with stat
+2026-06-29 15:21:39,501 -  * Debugger is active!
+2026-06-29 15:21:39,505 -  * Debugger PIN: 782-144-805
+2026-06-29 15:21:46,658 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-29 15:21:46,707 -  * Restarting with stat
+2026-06-29 15:21:47,339 -  * Debugger is active!
+2026-06-29 15:21:47,346 -  * Debugger PIN: 782-144-805
+2026-06-29 15:21:48,819 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-29 15:21:48,858 -  * Restarting with stat
+2026-06-29 15:21:49,742 -  * Debugger is active!
+2026-06-29 15:21:49,745 -  * Debugger PIN: 782-144-805
+2026-06-29 15:21:52,676 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-29 15:21:52,774 -  * Restarting with stat
+2026-06-29 15:21:53,538 -  * Debugger is active!
+2026-06-29 15:21:53,540 -  * Debugger PIN: 782-144-805
+2026-06-29 15:21:57,426 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-29 15:21:57,490 -  * Restarting with stat
+2026-06-29 15:26:07,384 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-29 15:26:07,384 - [33mPress CTRL+C to quit[0m
+2026-06-29 15:26:07,386 -  * Restarting with stat
+2026-06-29 15:26:07,926 -  * Debugger is active!
+2026-06-29 15:26:07,928 -  * Debugger PIN: 782-144-805
+2026-06-29 15:26:52,139 - 127.0.0.1 - - [29/Jun/2026 15:26:52] "GET / HTTP/1.1" 200 -
+2026-06-29 15:27:26,389 - 127.0.0.1 - - [29/Jun/2026 15:27:26] "[35m[1mPOST /register HTTP/1.1[0m" 500 -
+2026-06-29 15:27:26,524 - 127.0.0.1 - - [29/Jun/2026 15:27:26] "[36mGET /register?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-06-29 15:27:26,563 - 127.0.0.1 - - [29/Jun/2026 15:27:26] "[36mGET /register?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-06-29 15:27:26,644 - 127.0.0.1 - - [29/Jun/2026 15:27:26] "GET /register?__debugger__=yes&cmd=resource&f=console.png&s=aJZ4LstrNDy13osgxJ3E HTTP/1.1" 200 -
+2026-06-29 15:30:23,114 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-29 15:30:23,144 -  * Restarting with stat
+2026-06-29 15:30:23,578 -  * Debugger is active!
+2026-06-29 15:30:23,580 -  * Debugger PIN: 782-144-805
+2026-06-29 15:30:35,523 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-29 15:30:35,563 -  * Restarting with stat
+2026-06-29 15:31:53,113 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-29 15:31:53,113 - [33mPress CTRL+C to quit[0m
+2026-06-29 15:31:53,114 -  * Restarting with stat
+2026-06-29 15:31:53,462 -  * Debugger is active!
+2026-06-29 15:31:53,463 -  * Debugger PIN: 782-144-805
+2026-06-29 15:33:28,826 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-29 15:33:28,861 -  * Restarting with stat
+2026-06-29 15:33:29,309 -  * Debugger is active!
+2026-06-29 15:33:29,314 -  * Debugger PIN: 782-144-805
+2026-06-29 15:33:29,537 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-29 15:33:29,577 -  * Restarting with stat
+2026-06-29 15:33:30,167 -  * Debugger is active!
+2026-06-29 15:33:30,170 -  * Debugger PIN: 782-144-805
+2026-06-29 15:33:37,277 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-29 15:33:37,277 - [33mPress CTRL+C to quit[0m
+2026-06-29 15:33:37,278 -  * Restarting with stat
+2026-06-29 15:33:37,656 -  * Debugger is active!
+2026-06-29 15:33:37,658 -  * Debugger PIN: 782-144-805
+2026-06-29 15:34:00,732 - 127.0.0.1 - - [29/Jun/2026 15:34:00] "GET / HTTP/1.1" 200 -
+2026-06-29 15:36:45,277 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8000
+2026-06-29 15:36:45,278 - [33mPress CTRL+C to quit[0m
+2026-06-29 15:36:45,278 -  * Restarting with stat
+2026-06-29 15:36:45,604 -  * Debugger is active!
+2026-06-29 15:36:45,605 -  * Debugger PIN: 782-144-805
+2026-06-29 15:37:31,812 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-29 15:37:31,843 -  * Restarting with stat
+2026-06-29 15:37:32,295 -  * Debugger is active!
+2026-06-29 15:37:32,299 -  * Debugger PIN: 782-144-805
+2026-06-29 15:37:36,123 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-29 15:37:36,124 - [33mPress CTRL+C to quit[0m
+2026-06-29 15:37:36,126 -  * Restarting with stat
+2026-06-29 15:37:36,517 -  * Debugger is active!
+2026-06-29 15:37:36,527 -  * Debugger PIN: 782-144-805
+2026-06-29 15:37:50,653 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-29 15:37:50,694 -  * Restarting with stat
+2026-06-29 15:37:51,261 -  * Debugger is active!
+2026-06-29 15:37:51,265 -  * Debugger PIN: 782-144-805
+2026-06-29 15:38:14,143 - 127.0.0.1 - - [29/Jun/2026 15:38:14] "GET / HTTP/1.1" 200 -
+2026-06-29 15:38:14,257 - 127.0.0.1 - - [29/Jun/2026 15:38:14] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-06-29 15:38:47,180 - 127.0.0.1 - - [29/Jun/2026 15:38:47] "[35m[1mPOST /register HTTP/1.1[0m" 500 -
+2026-06-29 15:38:47,699 - 127.0.0.1 - - [29/Jun/2026 15:38:47] "[36mGET /register?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-06-29 15:38:47,702 - 127.0.0.1 - - [29/Jun/2026 15:38:47] "[36mGET /register?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-06-29 15:38:47,791 - 127.0.0.1 - - [29/Jun/2026 15:38:47] "GET /register?__debugger__=yes&cmd=resource&f=console.png&s=JLjBRKKPMSi1pbKfMfIV HTTP/1.1" 200 -
+2026-06-29 15:38:47,807 - 127.0.0.1 - - [29/Jun/2026 15:38:47] "[36mGET /register?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2026-06-29 15:41:01,966 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-29 15:41:01,966 - [33mPress CTRL+C to quit[0m
+2026-06-29 15:41:01,967 -  * Restarting with stat
+2026-06-29 15:41:02,451 -  * Debugger is active!
+2026-06-29 15:41:02,454 -  * Debugger PIN: 782-144-805
+2026-06-29 15:41:09,632 - 127.0.0.1 - - [29/Jun/2026 15:41:09] "GET / HTTP/1.1" 200 -
+2026-06-29 15:41:42,385 - 127.0.0.1 - - [29/Jun/2026 15:41:42] "[35m[1mPOST /register HTTP/1.1[0m" 500 -
+2026-06-29 15:41:42,550 - 127.0.0.1 - - [29/Jun/2026 15:41:42] "[36mGET /register?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-06-29 15:41:42,550 - 127.0.0.1 - - [29/Jun/2026 15:41:42] "[36mGET /register?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-06-29 15:41:42,612 - 127.0.0.1 - - [29/Jun/2026 15:41:42] "GET /register?__debugger__=yes&cmd=resource&f=console.png&s=pM5MlWp8G5kSe45p9Suk HTTP/1.1" 200 -
+2026-06-29 15:45:51,922 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-29 15:45:51,965 -  * Restarting with stat
+2026-06-29 15:45:52,660 -  * Debugger is active!
+2026-06-29 15:45:52,663 -  * Debugger PIN: 782-144-805
+2026-06-29 15:46:32,565 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-29 15:46:32,565 - [33mPress CTRL+C to quit[0m
+2026-06-29 15:46:32,566 -  * Restarting with stat
+2026-06-29 15:46:32,933 -  * Debugger is active!
+2026-06-29 15:46:32,935 -  * Debugger PIN: 782-144-805
+2026-06-29 15:46:37,971 - 127.0.0.1 - - [29/Jun/2026 15:46:37] "GET / HTTP/1.1" 200 -
+2026-06-29 15:47:39,429 - 127.0.0.1 - - [29/Jun/2026 15:47:39] "[32mPOST /register HTTP/1.1[0m" 302 -
+2026-06-29 15:47:39,436 - 127.0.0.1 - - [29/Jun/2026 15:47:39] "GET /verify HTTP/1.1" 200 -
+2026-06-29 15:48:50,615 - 127.0.0.1 - - [29/Jun/2026 15:48:50] "POST /verify HTTP/1.1" 200 -
+2026-06-29 15:49:00,493 - 127.0.0.1 - - [29/Jun/2026 15:49:00] "POST /verify HTTP/1.1" 200 -
+2026-06-29 15:49:05,888 - 127.0.0.1 - - [29/Jun/2026 15:49:05] "GET /verify HTTP/1.1" 200 -
+2026-06-29 15:49:25,533 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-29 15:49:25,596 -  * Restarting with stat
+2026-06-29 15:49:54,094 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-29 15:49:54,094 - [33mPress CTRL+C to quit[0m
+2026-06-29 15:49:54,096 -  * Restarting with stat
+2026-06-29 15:49:54,621 -  * Debugger is active!
+2026-06-29 15:49:54,626 -  * Debugger PIN: 782-144-805
+2026-06-29 15:49:59,529 - 127.0.0.1 - - [29/Jun/2026 15:49:59] "GET / HTTP/1.1" 200 -
+2026-06-29 15:50:44,155 - 127.0.0.1 - - [29/Jun/2026 15:50:44] "[35m[1mPOST /register HTTP/1.1[0m" 500 -
+2026-06-29 15:50:44,263 - 127.0.0.1 - - [29/Jun/2026 15:50:44] "[36mGET /register?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-06-29 15:50:44,263 - 127.0.0.1 - - [29/Jun/2026 15:50:44] "[36mGET /register?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-06-29 15:50:44,310 - 127.0.0.1 - - [29/Jun/2026 15:50:44] "GET /register?__debugger__=yes&cmd=resource&f=console.png&s=kdNxgXt9TtWG8wgCmPwQ HTTP/1.1" 200 -
+2026-06-29 16:01:10,859 - 127.0.0.1 - - [29/Jun/2026 16:01:10] "[35m[1mPOST /register HTTP/1.1[0m" 500 -
+2026-06-29 16:01:10,916 - 127.0.0.1 - - [29/Jun/2026 16:01:10] "[36mGET /register?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-06-29 16:01:10,918 - 127.0.0.1 - - [29/Jun/2026 16:01:10] "[36mGET /register?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-06-29 16:01:10,946 - 127.0.0.1 - - [29/Jun/2026 16:01:10] "[36mGET /register?__debugger__=yes&cmd=resource&f=console.png&s=kdNxgXt9TtWG8wgCmPwQ HTTP/1.1[0m" 304 -
+2026-06-29 16:01:49,193 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-29 16:01:49,283 -  * Restarting with stat
+2026-06-29 16:01:50,397 -  * Debugger is active!
+2026-06-29 16:01:50,401 -  * Debugger PIN: 782-144-805
+2026-06-29 16:02:03,970 - 127.0.0.1 - - [29/Jun/2026 16:02:03] "GET / HTTP/1.1" 200 -
+2026-06-29 16:02:39,984 - 127.0.0.1 - - [29/Jun/2026 16:02:39] "[35m[1mPOST /register HTTP/1.1[0m" 500 -
+2026-06-29 16:02:40,120 - 127.0.0.1 - - [29/Jun/2026 16:02:40] "[36mGET /register?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-06-29 16:02:40,121 - 127.0.0.1 - - [29/Jun/2026 16:02:40] "[36mGET /register?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-06-29 16:02:40,168 - 127.0.0.1 - - [29/Jun/2026 16:02:40] "GET /register?__debugger__=yes&cmd=resource&f=console.png&s=HX3rV5A1LoU5DPYxCJWJ HTTP/1.1" 200 -
+2026-06-29 16:04:29,962 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-29 16:04:29,962 - [33mPress CTRL+C to quit[0m
+2026-06-29 16:04:29,963 -  * Restarting with stat
+2026-06-29 16:04:30,335 -  * Debugger is active!
+2026-06-29 16:04:30,338 -  * Debugger PIN: 782-144-805
+2026-06-29 16:04:36,618 - 127.0.0.1 - - [29/Jun/2026 16:04:36] "GET / HTTP/1.1" 200 -
+2026-06-29 16:05:06,008 - 127.0.0.1 - - [29/Jun/2026 16:05:06] "[32mPOST /register HTTP/1.1[0m" 302 -
+2026-06-29 16:05:06,021 - 127.0.0.1 - - [29/Jun/2026 16:05:06] "GET /verify HTTP/1.1" 200 -
+2026-06-29 16:10:56,535 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-29 16:10:56,587 -  * Restarting with stat
+2026-06-29 16:11:53,791 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-29 16:11:53,791 - [33mPress CTRL+C to quit[0m
+2026-06-29 16:11:53,792 -  * Restarting with stat
+2026-06-29 16:11:54,440 -  * Debugger is active!
+2026-06-29 16:11:54,445 -  * Debugger PIN: 782-144-805
+2026-06-29 16:12:01,360 - 127.0.0.1 - - [29/Jun/2026 16:12:01] "GET / HTTP/1.1" 200 -
+2026-06-29 16:12:31,368 - 127.0.0.1 - - [29/Jun/2026 16:12:31] "[32mPOST /register HTTP/1.1[0m" 302 -
+2026-06-29 16:12:31,374 - 127.0.0.1 - - [29/Jun/2026 16:12:31] "GET /verify HTTP/1.1" 200 -
+2026-06-29 16:12:42,856 - pulkit456 : Email Verified
+2026-06-29 16:12:42,876 - 127.0.0.1 - - [29/Jun/2026 16:12:42] "[32mPOST /verify HTTP/1.1[0m" 302 -
+2026-06-29 16:12:42,920 - 127.0.0.1 - - [29/Jun/2026 16:12:42] "GET /login HTTP/1.1" 200 -
+2026-06-29 16:13:08,237 - pulkit456 : Successful Login
+2026-06-29 16:13:08,246 - 127.0.0.1 - - [29/Jun/2026 16:13:08] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-06-29 16:13:08,283 - 127.0.0.1 - - [29/Jun/2026 16:13:08] "GET /dashboard HTTP/1.1" 200 -
+2026-06-29 16:13:13,412 - pulkit456 : Logout
+2026-06-29 16:13:13,447 - 127.0.0.1 - - [29/Jun/2026 16:13:13] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-06-29 16:13:13,472 - 127.0.0.1 - - [29/Jun/2026 16:13:13] "GET / HTTP/1.1" 200 -
+2026-06-29 16:13:32,537 - pulkit456 : Successful Login
+2026-06-29 16:13:32,557 - 127.0.0.1 - - [29/Jun/2026 16:13:32] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-06-29 16:13:32,565 - 127.0.0.1 - - [29/Jun/2026 16:13:32] "GET /dashboard HTTP/1.1" 200 -
+2026-06-29 16:13:37,940 - 127.0.0.1 - - [29/Jun/2026 16:13:37] "[33mGET /forgot_password HTTP/1.1[0m" 404 -
+2026-06-29 16:18:03,789 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-29 16:18:03,825 -  * Restarting with stat
+2026-06-29 16:18:04,695 -  * Debugger is active!
+2026-06-29 16:18:04,700 -  * Debugger PIN: 782-144-805
+2026-06-29 16:18:28,710 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-29 16:18:28,781 -  * Restarting with stat
+2026-06-29 16:18:29,853 -  * Debugger is active!
+2026-06-29 16:18:29,860 -  * Debugger PIN: 782-144-805
+2026-06-29 16:18:36,227 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-29 16:18:36,344 -  * Restarting with stat
+2026-06-29 16:18:37,413 -  * Debugger is active!
+2026-06-29 16:18:37,418 -  * Debugger PIN: 782-144-805
+2026-06-29 16:18:38,918 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-29 16:18:38,985 -  * Restarting with stat
+2026-06-29 16:18:40,118 -  * Debugger is active!
+2026-06-29 16:18:40,128 -  * Debugger PIN: 782-144-805
+2026-06-29 16:23:27,692 - 127.0.0.1 - - [29/Jun/2026 16:23:27] "GET / HTTP/1.1" 200 -
+2026-06-29 16:23:52,476 - 127.0.0.1 - - [29/Jun/2026 16:23:52] "[35m[1mPOST /register HTTP/1.1[0m" 500 -
+2026-06-29 16:23:52,694 - 127.0.0.1 - - [29/Jun/2026 16:23:52] "[36mGET /register?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-06-29 16:23:52,697 - 127.0.0.1 - - [29/Jun/2026 16:23:52] "[36mGET /register?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-06-29 16:23:52,751 - 127.0.0.1 - - [29/Jun/2026 16:23:52] "GET /register?__debugger__=yes&cmd=resource&f=console.png&s=sqmp1NkFT79YPHbmb8h1 HTTP/1.1" 200 -
+2026-06-29 16:25:06,556 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-29 16:25:06,556 - [33mPress CTRL+C to quit[0m
+2026-06-29 16:25:06,559 -  * Restarting with stat
+2026-06-29 16:25:07,165 -  * Debugger is active!
+2026-06-29 16:25:07,169 -  * Debugger PIN: 782-144-805
+2026-06-29 16:25:16,875 - 127.0.0.1 - - [29/Jun/2026 16:25:16] "GET / HTTP/1.1" 200 -
+2026-06-29 16:25:44,430 - 127.0.0.1 - - [29/Jun/2026 16:25:44] "[32mPOST /register HTTP/1.1[0m" 302 -
+2026-06-29 16:25:44,444 - 127.0.0.1 - - [29/Jun/2026 16:25:44] "GET /verify HTTP/1.1" 200 -
+2026-06-29 16:25:55,239 - akhil123 : Email Verified
+2026-06-29 16:25:55,264 - 127.0.0.1 - - [29/Jun/2026 16:25:55] "[32mPOST /verify HTTP/1.1[0m" 302 -
+2026-06-29 16:25:55,279 - 127.0.0.1 - - [29/Jun/2026 16:25:55] "GET /login HTTP/1.1" 200 -
+2026-06-29 16:26:08,024 - akhil123 : Successful Login
+2026-06-29 16:26:08,035 - 127.0.0.1 - - [29/Jun/2026 16:26:08] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-06-29 16:26:08,043 - 127.0.0.1 - - [29/Jun/2026 16:26:08] "GET /dashboard HTTP/1.1" 200 -
+2026-06-29 16:26:10,306 - akhil123 : Logout
+2026-06-29 16:26:10,367 - 127.0.0.1 - - [29/Jun/2026 16:26:10] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-06-29 16:26:10,382 - 127.0.0.1 - - [29/Jun/2026 16:26:10] "GET / HTTP/1.1" 200 -
+2026-06-29 16:26:19,514 - 127.0.0.1 - - [29/Jun/2026 16:26:19] "GET /forgot_password HTTP/1.1" 200 -
+2026-06-29 16:26:28,577 - 127.0.0.1 - - [29/Jun/2026 16:26:28] "GET /register HTTP/1.1" 200 -
+2026-06-29 16:26:42,135 - 127.0.0.1 - - [29/Jun/2026 16:26:42] "GET /login HTTP/1.1" 200 -
+2026-06-29 16:26:47,726 - 127.0.0.1 - - [29/Jun/2026 16:26:47] "GET /forgot_password HTTP/1.1" 200 -
+2026-06-29 16:26:49,291 - 127.0.0.1 - - [29/Jun/2026 16:26:49] "GET /forgot_password HTTP/1.1" 200 -
+2026-06-29 16:26:51,093 - 127.0.0.1 - - [29/Jun/2026 16:26:51] "GET /register HTTP/1.1" 200 -
+2026-06-29 16:26:52,769 - 127.0.0.1 - - [29/Jun/2026 16:26:52] "GET / HTTP/1.1" 200 -
+2026-06-29 16:29:05,208 -  * Detected change in 'C:\\Users\\Pulkit Shukla\\OneDrive\\Desktop\\Cyber-Defense-System\\app.py', reloading
+2026-06-29 16:29:05,308 -  * Restarting with stat
+2026-06-29 16:34:04,398 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-29 16:34:04,398 - [33mPress CTRL+C to quit[0m
+2026-06-29 16:34:04,404 -  * Restarting with stat
+2026-06-29 16:34:05,047 -  * Debugger is active!
+2026-06-29 16:34:05,056 -  * Debugger PIN: 782-144-805
+2026-06-29 16:34:11,382 - 127.0.0.1 - - [29/Jun/2026 16:34:11] "GET / HTTP/1.1" 200 -
+2026-06-29 16:34:38,310 - 127.0.0.1 - - [29/Jun/2026 16:34:38] "[32mPOST /register HTTP/1.1[0m" 302 -
+2026-06-29 16:34:38,316 - 127.0.0.1 - - [29/Jun/2026 16:34:38] "GET /verify HTTP/1.1" 200 -
+2026-06-29 16:34:47,153 - mithu123 : Email Verified
+2026-06-29 16:34:47,174 - 127.0.0.1 - - [29/Jun/2026 16:34:47] "[32mPOST /verify HTTP/1.1[0m" 302 -
+2026-06-29 16:34:47,183 - 127.0.0.1 - - [29/Jun/2026 16:34:47] "GET /login HTTP/1.1" 200 -
+2026-06-29 16:34:57,937 - mithu123 : Failed Login (1/5)
+2026-06-29 16:34:57,951 - 127.0.0.1 - - [29/Jun/2026 16:34:57] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-06-29 16:34:57,958 - 127.0.0.1 - - [29/Jun/2026 16:34:57] "GET /login HTTP/1.1" 200 -
+2026-06-29 16:35:07,421 - mithu123 : Failed Login (2/5)
+2026-06-29 16:35:07,432 - 127.0.0.1 - - [29/Jun/2026 16:35:07] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-06-29 16:35:07,437 - 127.0.0.1 - - [29/Jun/2026 16:35:07] "GET /login HTTP/1.1" 200 -
+2026-06-29 16:35:16,586 - mithu123 : Failed Login (3/5)
+2026-06-29 16:35:16,600 - 127.0.0.1 - - [29/Jun/2026 16:35:16] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-06-29 16:35:16,611 - 127.0.0.1 - - [29/Jun/2026 16:35:16] "GET /login HTTP/1.1" 200 -
+2026-06-29 16:35:28,688 - mithu123 : Failed Login (4/5)
+2026-06-29 16:35:28,709 - 127.0.0.1 - - [29/Jun/2026 16:35:28] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-06-29 16:35:28,722 - 127.0.0.1 - - [29/Jun/2026 16:35:28] "GET /login HTTP/1.1" 200 -
+2026-06-29 16:35:38,620 - mithu123 : Account Locked
+2026-06-29 16:35:38,673 - 127.0.0.1 - - [29/Jun/2026 16:35:38] "POST /login HTTP/1.1" 200 -
+2026-06-29 16:35:44,031 - 127.0.0.1 - - [29/Jun/2026 16:35:44] "GET /forgot_password HTTP/1.1" 200 -
+2026-06-29 16:35:47,328 - 127.0.0.1 - - [29/Jun/2026 16:35:47] "GET /register HTTP/1.1" 200 -
+2026-06-29 16:36:09,561 - 127.0.0.1 - - [29/Jun/2026 16:36:09] "[32mPOST /register HTTP/1.1[0m" 302 -
+2026-06-29 16:36:09,581 - 127.0.0.1 - - [29/Jun/2026 16:36:09] "GET /register HTTP/1.1" 200 -
+2026-06-29 16:36:14,066 - 127.0.0.1 - - [29/Jun/2026 16:36:14] "GET / HTTP/1.1" 200 -
+2026-06-29 16:36:26,057 - mithu123 : Account Locked Login Attempt
+2026-06-29 16:36:26,070 - 127.0.0.1 - - [29/Jun/2026 16:36:26] "POST /login HTTP/1.1" 200 -
+2026-06-30 18:46:39,482 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-30 18:46:39,482 - [33mPress CTRL+C to quit[0m
+2026-06-30 18:46:39,484 -  * Restarting with stat
+2026-06-30 18:46:39,994 -  * Debugger is active!
+2026-06-30 18:46:39,998 -  * Debugger PIN: 782-144-805
+2026-06-30 18:46:47,209 - 127.0.0.1 - - [30/Jun/2026 18:46:47] "GET / HTTP/1.1" 200 -
+2026-06-30 18:46:47,347 - 127.0.0.1 - - [30/Jun/2026 18:46:47] "GET /static/style.css HTTP/1.1" 200 -
+2026-06-30 18:47:10,486 - 127.0.0.1 - - [30/Jun/2026 18:47:10] "GET / HTTP/1.1" 200 -
+2026-06-30 18:47:10,515 - 127.0.0.1 - - [30/Jun/2026 18:47:10] "GET /static/style.css HTTP/1.1" 200 -
+2026-06-30 18:47:10,922 - 127.0.0.1 - - [30/Jun/2026 18:47:10] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-06-30 18:49:46,790 - 127.0.0.1 - - [30/Jun/2026 18:49:46] "GET / HTTP/1.1" 200 -
+2026-06-30 18:49:46,842 - 127.0.0.1 - - [30/Jun/2026 18:49:46] "GET /static/style.css HTTP/1.1" 200 -
+2026-06-30 18:51:12,869 - 127.0.0.1 - - [30/Jun/2026 18:51:12] "GET / HTTP/1.1" 200 -
+2026-06-30 18:51:12,937 - 127.0.0.1 - - [30/Jun/2026 18:51:12] "GET /static/style.css HTTP/1.1" 200 -
+2026-06-30 18:51:14,469 - 127.0.0.1 - - [30/Jun/2026 18:51:14] "GET / HTTP/1.1" 200 -
+2026-06-30 18:51:14,500 - 127.0.0.1 - - [30/Jun/2026 18:51:14] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-06-30 18:51:15,289 - 127.0.0.1 - - [30/Jun/2026 18:51:15] "GET / HTTP/1.1" 200 -
+2026-06-30 18:51:15,319 - 127.0.0.1 - - [30/Jun/2026 18:51:15] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-06-30 18:51:15,706 - 127.0.0.1 - - [30/Jun/2026 18:51:15] "GET / HTTP/1.1" 200 -
+2026-06-30 18:51:15,736 - 127.0.0.1 - - [30/Jun/2026 18:51:15] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-06-30 18:51:15,928 - 127.0.0.1 - - [30/Jun/2026 18:51:15] "GET / HTTP/1.1" 200 -
+2026-06-30 18:51:15,979 - 127.0.0.1 - - [30/Jun/2026 18:51:15] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-06-30 18:53:16,641 - 127.0.0.1 - - [30/Jun/2026 18:53:16] "GET / HTTP/1.1" 200 -
+2026-06-30 18:53:16,762 - 127.0.0.1 - - [30/Jun/2026 18:53:16] "GET /static/style.css HTTP/1.1" 200 -
+2026-06-30 18:58:37,398 - 127.0.0.1 - - [30/Jun/2026 18:58:37] "GET / HTTP/1.1" 200 -
+2026-06-30 18:58:37,507 - 127.0.0.1 - - [30/Jun/2026 18:58:37] "GET /static/style.css HTTP/1.1" 200 -
+2026-06-30 19:02:07,202 - 127.0.0.1 - - [30/Jun/2026 19:02:07] "GET / HTTP/1.1" 200 -
+2026-06-30 19:02:07,299 - 127.0.0.1 - - [30/Jun/2026 19:02:07] "GET /static/style.css HTTP/1.1" 200 -
+2026-06-30 19:06:10,652 - 127.0.0.1 - - [30/Jun/2026 19:06:10] "GET / HTTP/1.1" 200 -
+2026-06-30 19:06:10,740 - 127.0.0.1 - - [30/Jun/2026 19:06:10] "GET /static/style.css HTTP/1.1" 200 -
+2026-06-30 19:07:27,551 - 127.0.0.1 - - [30/Jun/2026 19:07:27] "GET / HTTP/1.1" 200 -
+2026-06-30 19:07:27,628 - 127.0.0.1 - - [30/Jun/2026 19:07:27] "GET /static/style.css HTTP/1.1" 200 -
+2026-06-30 19:07:28,743 - 127.0.0.1 - - [30/Jun/2026 19:07:28] "GET / HTTP/1.1" 200 -
+2026-06-30 19:07:28,804 - 127.0.0.1 - - [30/Jun/2026 19:07:28] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-06-30 19:07:29,192 - 127.0.0.1 - - [30/Jun/2026 19:07:29] "GET / HTTP/1.1" 200 -
+2026-06-30 19:07:29,257 - 127.0.0.1 - - [30/Jun/2026 19:07:29] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-06-30 19:07:29,397 - 127.0.0.1 - - [30/Jun/2026 19:07:29] "GET / HTTP/1.1" 200 -
+2026-06-30 19:07:29,484 - 127.0.0.1 - - [30/Jun/2026 19:07:29] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-06-30 19:07:31,501 - 127.0.0.1 - - [30/Jun/2026 19:07:31] "GET / HTTP/1.1" 200 -
+2026-06-30 19:07:31,566 - 127.0.0.1 - - [30/Jun/2026 19:07:31] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-06-30 19:11:44,365 - 127.0.0.1 - - [30/Jun/2026 19:11:44] "GET / HTTP/1.1" 200 -
+2026-06-30 19:11:44,428 - 127.0.0.1 - - [30/Jun/2026 19:11:44] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-06-30 19:16:31,589 - 127.0.0.1 - - [30/Jun/2026 19:16:31] "GET / HTTP/1.1" 200 -
+2026-06-30 19:16:31,660 - 127.0.0.1 - - [30/Jun/2026 19:16:31] "GET /static/style.css HTTP/1.1" 200 -
+2026-06-30 19:16:54,588 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-30 19:16:54,589 - [33mPress CTRL+C to quit[0m
+2026-06-30 19:16:54,591 -  * Restarting with stat
+2026-06-30 19:16:55,583 -  * Debugger is active!
+2026-06-30 19:16:55,585 -  * Debugger PIN: 782-144-805
+2026-06-30 19:17:01,400 - 127.0.0.1 - - [30/Jun/2026 19:17:01] "GET / HTTP/1.1" 200 -
+2026-06-30 19:17:01,772 - 127.0.0.1 - - [30/Jun/2026 19:17:01] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-06-30 19:18:25,098 - 127.0.0.1 - - [30/Jun/2026 19:18:25] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-06-30 19:18:25,240 - 127.0.0.1 - - [30/Jun/2026 19:18:25] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2026-06-30 19:19:10,999 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-30 19:19:11,000 - [33mPress CTRL+C to quit[0m
+2026-06-30 19:19:11,006 -  * Restarting with stat
+2026-06-30 19:19:11,665 -  * Debugger is active!
+2026-06-30 19:19:11,667 -  * Debugger PIN: 782-144-805
+2026-06-30 19:19:17,956 - 127.0.0.1 - - [30/Jun/2026 19:19:17] "GET / HTTP/1.1" 200 -
+2026-06-30 19:19:18,189 - 127.0.0.1 - - [30/Jun/2026 19:19:18] "GET /static/style.css HTTP/1.1" 200 -
+2026-06-30 19:23:11,590 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-30 19:23:11,590 - [33mPress CTRL+C to quit[0m
+2026-06-30 19:23:11,592 -  * Restarting with stat
+2026-06-30 19:23:11,910 -  * Debugger is active!
+2026-06-30 19:23:11,913 -  * Debugger PIN: 782-144-805
+2026-06-30 19:23:17,193 - 127.0.0.1 - - [30/Jun/2026 19:23:17] "GET / HTTP/1.1" 200 -
+2026-06-30 19:23:17,291 - 127.0.0.1 - - [30/Jun/2026 19:23:17] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-06-30 19:23:45,300 - 127.0.0.1 - - [30/Jun/2026 19:23:45] "[32mPOST /register HTTP/1.1[0m" 302 -
+2026-06-30 19:23:45,346 - 127.0.0.1 - - [30/Jun/2026 19:23:45] "GET /verify HTTP/1.1" 200 -
+2026-06-30 19:24:07,265 - mithu1234 : Email Verified
+2026-06-30 19:24:07,281 - 127.0.0.1 - - [30/Jun/2026 19:24:07] "[32mPOST /verify HTTP/1.1[0m" 302 -
+2026-06-30 19:24:07,288 - 127.0.0.1 - - [30/Jun/2026 19:24:07] "GET /login HTTP/1.1" 200 -
+2026-06-30 19:24:43,634 - mithu1234 : Successful Login
+2026-06-30 19:24:43,643 - 127.0.0.1 - - [30/Jun/2026 19:24:43] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-06-30 19:24:43,683 - 127.0.0.1 - - [30/Jun/2026 19:24:43] "GET /dashboard HTTP/1.1" 200 -
+2026-06-30 19:24:46,605 - mithu1234 : Logout
+2026-06-30 19:24:46,632 - 127.0.0.1 - - [30/Jun/2026 19:24:46] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-06-30 19:24:46,643 - 127.0.0.1 - - [30/Jun/2026 19:24:46] "GET / HTTP/1.1" 200 -
+2026-06-30 19:24:46,679 - 127.0.0.1 - - [30/Jun/2026 19:24:46] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-06-30 19:24:46,698 - 127.0.0.1 - - [30/Jun/2026 19:24:46] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-06-30 19:25:04,034 - 127.0.0.1 - - [30/Jun/2026 19:25:04] "GET / HTTP/1.1" 200 -
+2026-06-30 19:25:04,068 - 127.0.0.1 - - [30/Jun/2026 19:25:04] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-06-30 19:25:05,211 - 127.0.0.1 - - [30/Jun/2026 19:25:05] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-06-30 19:25:25,779 - mithu1234 : Successful Login
+2026-06-30 19:25:25,791 - 127.0.0.1 - - [30/Jun/2026 19:25:25] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-06-30 19:25:25,795 - 127.0.0.1 - - [30/Jun/2026 19:25:25] "GET /dashboard HTTP/1.1" 200 -
+2026-06-30 22:12:03,689 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-30 22:12:03,689 - [33mPress CTRL+C to quit[0m
+2026-06-30 22:12:03,695 -  * Restarting with stat
+2026-06-30 22:12:04,458 -  * Debugger is active!
+2026-06-30 22:12:04,462 -  * Debugger PIN: 782-144-805
+2026-06-30 22:12:10,330 - 127.0.0.1 - - [30/Jun/2026 22:12:10] "GET / HTTP/1.1" 200 -
+2026-06-30 22:12:10,459 - 127.0.0.1 - - [30/Jun/2026 22:12:10] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-06-30 22:12:26,992 - 127.0.0.1 - - [30/Jun/2026 22:12:26] "GET / HTTP/1.1" 200 -
+2026-06-30 22:12:27,086 - 127.0.0.1 - - [30/Jun/2026 22:12:27] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-06-30 22:12:27,153 - 127.0.0.1 - - [30/Jun/2026 22:12:27] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-01 19:53:55,732 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-01 19:53:55,732 - [33mPress CTRL+C to quit[0m
+2026-07-01 19:53:55,734 -  * Restarting with stat
+2026-07-01 19:53:56,199 -  * Debugger is active!
+2026-07-01 19:53:56,200 -  * Debugger PIN: 782-144-805
+2026-07-01 19:54:16,237 - 127.0.0.1 - - [01/Jul/2026 19:54:16] "GET / HTTP/1.1" 200 -
+2026-07-01 19:54:16,424 - 127.0.0.1 - - [01/Jul/2026 19:54:16] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-07-01 19:54:16,501 - 127.0.0.1 - - [01/Jul/2026 19:54:16] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-01 19:54:52,859 - 127.0.0.1 - - [01/Jul/2026 19:54:52] "[32mPOST /register HTTP/1.1[0m" 302 -
+2026-07-01 19:54:52,879 - 127.0.0.1 - - [01/Jul/2026 19:54:52] "GET /verify HTTP/1.1" 200 -
+2026-07-01 19:55:38,480 - Pulkit270 : Email Verified
+2026-07-01 19:55:38,497 - 127.0.0.1 - - [01/Jul/2026 19:55:38] "[32mPOST /verify HTTP/1.1[0m" 302 -
+2026-07-01 19:55:38,521 - 127.0.0.1 - - [01/Jul/2026 19:55:38] "GET /login HTTP/1.1" 200 -
+2026-07-01 19:56:00,365 - Pulkit270 : Successful Login
+2026-07-01 19:56:00,374 - 127.0.0.1 - - [01/Jul/2026 19:56:00] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-07-01 19:56:00,396 - 127.0.0.1 - - [01/Jul/2026 19:56:00] "GET /dashboard HTTP/1.1" 200 -
+2026-07-01 20:01:35,561 - 127.0.0.1 - - [01/Jul/2026 20:01:35] "GET /dashboard HTTP/1.1" 200 -
+2026-07-01 20:01:36,312 - 127.0.0.1 - - [01/Jul/2026 20:01:36] "GET /dashboard HTTP/1.1" 200 -
+2026-07-01 20:01:36,506 - 127.0.0.1 - - [01/Jul/2026 20:01:36] "GET /dashboard HTTP/1.1" 200 -
+2026-07-01 20:01:36,700 - 127.0.0.1 - - [01/Jul/2026 20:01:36] "GET /dashboard HTTP/1.1" 200 -
+2026-07-01 20:01:36,891 - 127.0.0.1 - - [01/Jul/2026 20:01:36] "GET /dashboard HTTP/1.1" 200 -
+2026-07-01 20:01:37,092 - 127.0.0.1 - - [01/Jul/2026 20:01:37] "GET /dashboard HTTP/1.1" 200 -
+2026-07-01 20:01:37,330 - 127.0.0.1 - - [01/Jul/2026 20:01:37] "GET /dashboard HTTP/1.1" 200 -
+2026-07-01 20:01:38,820 - Pulkit270 : Logout
+2026-07-01 20:01:38,859 - 127.0.0.1 - - [01/Jul/2026 20:01:38] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-07-01 20:01:38,864 - 127.0.0.1 - - [01/Jul/2026 20:01:38] "GET / HTTP/1.1" 200 -
+2026-07-01 20:01:38,886 - 127.0.0.1 - - [01/Jul/2026 20:01:38] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-07-01 20:01:51,230 - Pulkit270 : Successful Login
+2026-07-01 20:01:51,275 - 127.0.0.1 - - [01/Jul/2026 20:01:51] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-07-01 20:01:51,281 - 127.0.0.1 - - [01/Jul/2026 20:01:51] "GET /dashboard HTTP/1.1" 200 -
+2026-07-01 20:01:54,994 - Pulkit270 : Logout
+2026-07-01 20:01:55,015 - 127.0.0.1 - - [01/Jul/2026 20:01:55] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-07-01 20:01:55,027 - 127.0.0.1 - - [01/Jul/2026 20:01:55] "GET / HTTP/1.1" 200 -
+2026-07-01 20:01:55,050 - 127.0.0.1 - - [01/Jul/2026 20:01:55] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-07-01 20:03:22,184 - Pulkit270 : Successful Login
+2026-07-01 20:03:22,202 - 127.0.0.1 - - [01/Jul/2026 20:03:22] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-07-01 20:03:22,215 - 127.0.0.1 - - [01/Jul/2026 20:03:22] "GET /dashboard HTTP/1.1" 200 -
